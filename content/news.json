@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-09T12:17:45.799Z",
+  "updated": "2026-12-09T13:17:45.592Z",
   "items": [
+    {
+      "kind": "news",
+      "id": "gn-nNkN6aXZJLVRNV0ppTFhKVEU",
+      "title": "I Went To A 'Parents Should Know Before You Buy GTA 6' Talk This Weekend",
+      "source": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV2VJeFh3ZVlCaXVEODJTV0M1MmRJR2xDU1k4SEVNZmMyNTlhRlJBUC1fWjd2cGc3YnpZYWlpUVVlR2JEOVpvZTk0TlV3Vzl3a2RqVlM3YndkUXZCVHBoLXJSLVB3dXVpa25semlEQnhUUXZ1TWpHT09XaUpvUlBnNkN6aXZJLVRNV0ppTFhKVEU?oc=5",
+      "date": "2026-12-09T13:00:22.000Z",
+      "seen": "2026-12-09T13:17:45.592Z"
+    },
+    {
+      "kind": "news",
+      "id": "gn-F3ZjRFLUhYaThwNmNpZ3lvUA",
+      "title": "Can You Save Karim in GTA 6? VCIA Takedown Explained",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92dElZVnBRYlczWUJ2RmRTRm00MzAyN1QwWHR2QTZ1ZnRKb3ZqQXF3bGFockdJbldfRVpxdkc0VjA3N3RYQjFnb0djeVlkSFJDR0dSTm9jN2JwSXF3ZjRFLUhYaThwNmNpZ3lvUA?oc=5",
+      "date": "2026-12-09T12:55:47.000Z",
+      "seen": "2026-12-09T13:17:45.592Z"
+    },
+    {
+      "kind": "news",
+      "id": "gn-xcU1ZazZCMGExcHNMOS1rZHM",
+      "title": "GTA VI stars Manni Perez and Dylan Rourke sign with talent agency UTA",
+      "source": "Plataforma Media",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWHpIemZGMTVFRUUwajZOSnJoc2hRdS1icUI0VEZGM0dNSmZFcHFZM004bG1Fd2kzM1NhY05HbjJQaURBN3BvUHEwam93bFpyaXhVakdUMnpibERJTENUUjRUS2RzMDlZWG51Skg3MzU5S095N25SclhRb0dWWTh1MDVMUTlLOU5mYTZlN0FFX0t3WVF4RTdnMkVnZ3d6VkRYQUNKSm5xcU1ZazZCMGExcHNMOS1rZHM?oc=5",
+      "date": "2026-12-09T12:37:08.000Z",
+      "seen": "2026-12-09T13:17:45.592Z"
+    },
+    {
+      "kind": "news",
+      "id": "gn-Q1htOUZ1TjdlSmkySFJ1MGhR",
+      "title": "Can You Save Nicole in GTA 6? How to Get the Perfect Heist Ending",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96TjY1YkhlRnBGVW9vdGN1OVpnb0l3Z25HUi1DOFZjZzV3WFR2SElldUExVFZXeV9nRHZhSnZ6RXhnZ0pJcm9yRVFuZG02dUUyVWJuRWstR0xlcWh4Q1htOUZ1TjdlSmkySFJ1MGhR?oc=5",
+      "date": "2026-12-09T12:36:07.000Z",
+      "seen": "2026-12-09T13:17:45.592Z"
+    },
+    {
+      "kind": "news",
+      "id": "gn-MHBFa3hTdWRpMml4MVVXREtJ",
+      "title": "GTA VI is now playable on Samsung Smart TVs via the Xbox app",
+      "source": "Instant Gaming News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1ctTHRRRWdQd3lpbV82RG1ueVdralNWU0h5dkxtVnJ3WGJVYVBSSG5PNXZQMGN5M05uU1V6YmRvTkFveWhZclMzUHlUT3NZVkNMOGRDVkZwdTdwOUdVMy1UMUYwNEVfbE9TbUV3WHpTWDRSRHZjQVdSR3FSVm5OaTVxdHZ4aS1HeUxDYWxybUotUHFfQjlQT1psVWc4MHBFa3hTdWRpMml4MVVXREtJ?oc=5",
+      "date": "2026-12-09T12:19:50.000Z",
+      "seen": "2026-12-09T13:17:45.592Z"
+    },
     {
       "kind": "news",
       "id": "gn-tSE03ZWlPd0dDVS1EUGxTZHc",
@@ -675,51 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUdOSVJaY1hmOENXU00xVF80T3JLYVRPLXBPZnBOZ2FTc2N3Q2FiS0dLa3pnOGpEYl84dVgxMlFHazY2WFhZVTQ3elBpNXhWTUhCWS1IdHYwX0RMQUhMVVJ5RU9JR29uaXc4MElJd2pMN3FrY0tMTWVFWG9peDdOUkNpNm5jSkQxTm1ubDV5U0hIajdqMmhjX3V2QmgzWlo3RXl4YVQ0OG5FSjZ4UkNvbW1FNlJmSldpWXNzMw?oc=5",
       "date": "2026-12-08T12:46:10.000Z",
       "seen": "2026-12-08T19:17:45.484Z"
-    },
-    {
-      "kind": "news",
-      "id": "gn-J4a3FnTzFrMUozbXU2NmdwUQ",
-      "title": "How Old Is Niko Bellic in GTA 6?",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5cjhYZ2ZET0Nud0xTSEh4YUxidmZSbTFfSFp0WlNYZ3BKekFFekNOc3BUblZzTmNxX2Z5LXZ3QUM4Mk9EQl9rdG1paFhldTVWZkVxcjRXZ2U1MEFRVzY5bTJ4a3FnTzFrMUozbXU2NmdwUQ?oc=5",
-      "date": "2026-12-08T11:48:50.000Z",
-      "seen": "2026-12-08T19:17:45.484Z"
-    },
-    {
-      "kind": "news",
-      "id": "gn-tNV9DLWpwQmRKb29YU3Bzd1E",
-      "title": "GTA 6 Update 1.003.001 Is Live Today – December 8 Patch Notes",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82bkxCZk5YOEx4b3hNMzlTSTZicU5XS0hOTkhkQnBydDczNG81eVlHb0g5TmlUS2d3cjh0Z01Sc2NuVVpCX0g1WkpnYUZnblV1SFQwazM3Y3lNZHZRSEZuNlg2MFltNV9DLWpwQmRKb29YU3Bzd1E?oc=5",
-      "date": "2026-12-08T11:05:05.000Z",
-      "seen": "2026-12-08T19:17:45.484Z"
-    },
-    {
-      "kind": "official",
-      "id": "gn-tYmVaei1DQVR2c0djVXp4eU8",
-      "title": "New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed",
-      "source": "RockstarINTEL",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGZjYWRrYW5RWW9ycDkweEhoUzhhcEVGUVNONDU5b0M1aGRZeWIzVHQtcWZBLTA5WDJ6YlhzTmRZRnF0WHlIZmJrUS1JVndmTWlPbmdXV0t6TFpkZnpvNFB4UHFsSGcwcEVGTkNuSkJhVF91Z211eEhoVzVOb1dtYmVaei1DQVR2c0djVXp4eU8?oc=5",
-      "date": "2026-12-08T10:53:41.000Z",
-      "seen": "2026-12-08T19:17:45.484Z"
-    },
-    {
-      "kind": "news",
-      "id": "gn-EMTF5Q3JuMjRZVXlmLU5aejg",
-      "title": "GTA VI Records: Big Launch, Unproven Industry Shift",
-      "source": "destroy all fanboys!",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWtEd3JIb0IzRDdaRzl0WHZuUzhoR3BlSkR2YXcwVjBqUFFjWW1sbHYzRUFKTXdlekxYUzkyelZ5V0E1TDk1dUo3S1JiamRjZGg2dllhYWdRSzItZjVXMGtDSmFHREFRdHBMN2Y1cTdUTl9neWgzaGcwWHlXeV9hSmNEMTF5Q3JuMjRZVXlmLU5aejg?oc=5",
-      "date": "2026-12-08T06:28:27.000Z",
-      "seen": "2026-12-08T09:17:45.436Z"
-    },
-    {
-      "kind": "news",
-      "id": "gn-N3VZN1lqMU0xN0R0RDliamx3",
-      "title": "GTA 6 is approaching 60 million sales and $5 billion in revenue, with PS5 driving 77% of sales",
-      "source": "TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRDltX1VsS1FuM1Z4RDF1WWZDWExUamhFMkxsZnMwRzNmVWNqM05uOUsxYkhZdEcwU29ZZnlnMFFxOHFCX2ZqcUZEY09DblRpTVh5S0hnMXQzdlRaWEl3MWtPdEVoZGNtd0w1dnY0M1NiYndtVXBDQlplM0oyVXRRZFRyb2Nfb0U0R2VNei1tc2pickY2RTlIdzVDUDhoV2FJUlYxeFN1YklYTHUyQjlkS3I1V0h5blczUW5OVUQzNzhTMGhQc3JOQm8tbHJtbEZzTUxxTFRjTTlPN3VZN1lqMU0xN0R0RDliamx3?oc=5",
-      "date": "2026-12-08T06:23:03.000Z",
-      "seen": "2026-12-08T09:17:45.436Z"
     }
   ]
 }
