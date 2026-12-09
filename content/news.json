@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:17:45.373Z",
+  "updated": "2026-12-09T01:17:50.202Z",
   "items": [
     {
       "kind": "news",
@@ -9,6 +9,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0ZHE0MUdRLVVrU1h3VW56QkVQRmRPZ3NJVkZaRVdBbjBKZmdqVUJUTlk5YzhRRXJ4T3h4SmpqMWt0NHlKVDhWRUxEUU1fYXVqRjNDNmZtSm1pVmtPc3VoN3I2TzU5Znc?oc=5",
       "date": "2026-12-08T22:54:30.000Z",
       "seen": "2026-12-09T00:17:45.373Z"
+    },
+    {
+      "kind": "news",
+      "id": "gn-Ric1luTGl6TlgycGc1ZlFhTQ",
+      "title": "'GTA 6' illegal PC port now reportedly runs on handheld systems",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjVwS3ZVcEVIRTUzcFVFYXdUQlNFcGJHVVFkdUYxUlV1emxPendIVjZ4WWNLR1JDQVVVcDJQYmM0YnlLWml5VTJXTGgxdksyRXF4MjhTLXVtVHFJRWxONTFKcmdXQVA4VnBIVGxSNmhJTWh1SUJxc05DYmFoSlpQNjhjekE0YWVVWURic1luTGl6TlgycGc1ZlFhTQ?oc=5",
+      "date": "2026-12-08T22:28:03.000Z",
+      "seen": "2026-12-09T01:17:50.202Z"
     },
     {
       "kind": "news",
@@ -711,15 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xX3o0aGNUZG9CTTlTWHVKN3ZMUzR1enpDak5LS29PMzJISk5PWnhGT2s5LWNUeWdYWGVtR21ZTFZtM05uaFlQTDIzVmQ2MDJISmJCMWtJZEJoV3huOUQxa01oR1lpOHRxX19XTnhydlBweHdfamJMSU5iNkhyUQ?oc=5",
       "date": "2026-12-07T17:02:17.000Z",
       "seen": "2026-12-08T04:17:45.179Z"
-    },
-    {
-      "kind": "news",
-      "id": "gn-FzTDVzMTZHaHdkNnp1RTNyQQ",
-      "title": "5 Best GTA 6 Villains, Ranked",
-      "source": "SVG",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Vd2tuUkRWWWhIQ2Utb05ZTE9jUTUwQ01xUUNCMXFYSms1cEtFY3FfeHVuZGJCak9Vb1dKWl9zeW52TEZWZVdXUTk5OWVOV3RxanBDSXFzTDVzMTZHaHdkNnp1RTNyQQ?oc=5",
-      "date": "2026-12-07T17:00:00.000Z",
-      "seen": "2026-12-08T02:17:45.468Z"
     }
   ]
 }
