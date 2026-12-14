@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:17:51.857Z",
+  "updated": "2026-12-14T21:17:54.933Z",
   "items": [
     {
       "kind": "news",
@@ -81,6 +81,15 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ia0d5bW9GMlJhbEtWMHc1MFZxU0xPUGFzN1lfRXBZQnBCYWtfclZnek9UWGNlZ0k3cUhnenlFWVVyNWFrVmVjNDVJU0lIalhCbVVN?oc=5",
       "date": "2026-12-14T14:18:03.000Z",
       "seen": "2026-12-14T17:17:45.218Z"
+    },
+    {
+      "kind": "news",
+      "id": "gn-HbWpQeW5BNTFodXAwT3ZCUlk",
+      "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
+      "source": "GameSpot",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWSnFyVU1SVFV6Z0pKUE1vbjg4MkwtNUFjUWFnYW9BUnBWWmFNSVR5LU9nMlVnNFQtVndLWWltNUVJYzZyc0czMl9PX0F6UGFyd2JDaXBnUFNqc0FfYlJ5SE9ITHc1NFg2bWoxLXZHbWpQeW5BNTFodXAwT3ZCUlk?oc=5",
+      "date": "2026-12-14T14:17:05.000Z",
+      "seen": "2026-12-14T21:17:54.933Z"
     },
     {
       "kind": "news",
@@ -710,15 +719,6 @@
       "source": "MonsterVine",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVUlNHVEszOEMtMUZWbDExWGctYUQ4S2RMRlRsZWV2MG5vWWw0dkJNRHBqTFlQR2hhc0FsdnhMU3E0NWZZZHNHRER4Zlp0UllMWEU4Mm1YRk8zQ0pUdGFFcHV6SjNxSjZucHRXdHhvLWd0V2xCTDdEbnpNU2I?oc=5",
       "date": "2026-12-13T06:39:12.000Z",
-      "seen": "2026-12-13T10:17:45.121Z"
-    },
-    {
-      "kind": "news",
-      "id": "gn-RsM2dqaHBCWldvQ2haSkE1WQ",
-      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-      "source": "infoq.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMmZwU19wQjFMUG9oMEhGZzZ4OWZOT0stcWhRd3dyWU9jbmtDY1M1MnJBS1R2N3VaRVh3aEtnMnhtVGtRSjN3SVVNdy1acS0tMEJYUTR2SzN6Y2RsM2dqaHBCWldvQ2haSkE1WQ?oc=5",
-      "date": "2026-12-13T06:31:29.000Z",
       "seen": "2026-12-13T10:17:45.121Z"
     }
   ]
