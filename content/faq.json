@@ -80,6 +80,42 @@
   {
    "title": "PlayStation LifeStyle – no dedicated first-person mode",
    "url": "https://www.playstationlifestyle.net/2026/11/20/rockstar-games-gta-6-first-person-mode-glitch"
+  },
+  {
+   "title": "Nintendo Life – Game of the Year at The Game Awards",
+   "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
+  },
+  {
+   "title": "TechPowerUp – every Game Awards 2026 winner",
+   "url": "https://www.techpowerup.com/355738/gta-6-dominates-the-game-awards-2026-here-are-all-the-winners"
+  },
+  {
+   "title": "TweakTown – Alinea's 65 million estimate",
+   "url": "https://www.tweaktown.com/news/115500/gta-6-is-the-ninth-best-selling-game-of-all-time-with-65-million-copies-sold-analyst-firm-estimates/index.html"
+  },
+  {
+   "title": "Gamereactor – Take-Two takedown notice mentions a commercial release",
+   "url": "https://www.gamereactor.eu/take-two-dmca-notice-hints-gta-6-pc-release/"
+  },
+  {
+   "title": "Kotaku – online mode reportedly not before summer 2027",
+   "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+  },
+  {
+   "title": "PC Gamer – how cheats unlock and work",
+   "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-cheats-list"
+  },
+  {
+   "title": "The Loadout – cheats turn off saving and trophies",
+   "url": "https://theloadout.com/gta-6-cheats-all-61-codes-and-how-to-unlock-them"
+  },
+  {
+   "title": "Rockstar Support – GTA VI launch updates",
+   "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+  },
+  {
+   "title": "GameSpot – the 8 December update",
+   "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/"
   }
  ],
  "items": [
@@ -90,12 +126,12 @@
   },
   {
    "q": "Are the reviews good?",
-   "a": "Yes. GTA 6 scored 99 on Metacritic, tying The Legend of Zelda: Ocarina of Time for the highest score on the site. Critics praised the world and the story; the 30 fps target, some clunky combat and a crowded Vice City were the most common complaints.",
+   "a": "Yes. GTA 6 scored 99 on Metacritic, tying The Legend of Zelda: Ocarina of Time for the highest score on the site. Critics praised the world and the story; the 30 fps target, some clunky combat and a crowded Vice City were the most common complaints. On 10 December it won Game of the Year at The Game Awards, one of eight awards it took that night.",
    "link": null
   },
   {
    "q": "How many copies has GTA 6 sold?",
-   "a": "Take-Two says it sold 32.5 million units before release and made about $3.79 billion in retail sales worldwide by the end of launch day, 19 November. Those are the company's own estimates, and it called it the biggest launch of any entertainment product.",
+   "a": "Take-Two says it sold 32.5 million units before release and made about $3.79 billion in retail sales worldwide by the end of launch day, 19 November. Those are the company's own estimates. Analytics firm Alinea Analytics puts it at about 65 million copies by 28 December, but that's an outside estimate; Take-Two's next figures are due with its results in February.",
    "link": "/rumors/#day-one-sales"
   },
   {
@@ -105,12 +141,12 @@
   },
   {
    "q": "Is GTA 6 on PC?",
-   "a": "Not at launch. Rockstar hasn't announced a PC version. GamesBeat reported in October 2026, citing four sources, that a PC release is planned for January to March 2027. Rockstar didn't comment, so treat that as unconfirmed.",
+   "a": "Not yet, and Rockstar hasn't announced a PC version. GamesBeat reported in October 2026, citing four sources, that a PC release is planned for January to March 2027. Take-Two's takedowns of fan-made PC ports in December referred to its own \"commercial release\", which outlets read as a hint. Until Rockstar says so, treat the date as unconfirmed.",
    "link": "/launch/"
   },
   {
    "q": "Does GTA 6 have online multiplayer?",
-   "a": "Not at launch. Rockstar calls GTA 6 a single-player experience and hasn't announced an online mode. Any dates you see are rumours.",
+   "a": "Not yet. Rockstar calls GTA 6 a single-player experience and hasn't announced an online mode. Kotaku reported in December, citing sources, that it's unlikely before summer 2027. Any exact dates you see are rumours.",
    "link": "/features/"
   },
   {
@@ -137,6 +173,11 @@
    "q": "How big is the download?",
    "a": "Rockstar lists up to 212 GB on PS5, depending on your console, and the Xbox Series X|S install is reported at about 212 GB too. Two updates arrived before launch: about 1 GB on 13 November, then about 600 MB on PS5 and 1.6 GB on Xbox on 16 November. On PS5 you also need Sony's latest system update before the game will start.",
    "link": "/launch/"
+  },
+  {
+   "q": "Has GTA 6 been patched since launch?",
+   "a": "Yes, several times. Rockstar's updates so far have been fixes: crashes, autosave, missions that wouldn't start or finish, stuck weather, wanted levels and phone calls. The most recent widely reported one came on 8 December. None has added new features or modes.",
+   "link": null
   },
   {
    "q": "Does the physical edition come with a disc?",
@@ -175,7 +216,7 @@
   },
   {
    "q": "Are there cheat codes?",
-   "a": "Nobody knows until people play it. GTA V had cheats but no money cheat. Any GTA 6 cheat list published before launch is made up.",
+   "a": "Yes, but only after you finish the main story. Open the phone, hold L1 and press R1 (LB and RB on Xbox), then enter the code on the D-pad. Most cheats also need their own challenge done first. Guides count 61 in all, including one that gives $250,000. Using a cheat turns off saving, trophies and achievements until you reload, so keep a separate save.",
    "link": null
   },
   {

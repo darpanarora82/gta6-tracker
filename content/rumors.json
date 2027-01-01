@@ -1,6 +1,6 @@
 {
   "intro": "What people are saying about GTA 6 that Rockstar hasn't confirmed. Each claim has a status, what would settle it and where it came from. We check them against the real game after launch and move them to Confirmed or Debunked.",
-  "updated": "2026-11-21",
+  "updated": "2027-01-01",
   "statuses": {
     "rumour": "Rumour: a claim from an insider or leaker, nothing official",
     "leak": "Leak: material that appeared without Rockstar's approval; not fully verified",
@@ -12,11 +12,19 @@
   "items": [
     {
       "id": "online-timing",
-      "title": "GTA 6 Online arrives within weeks of launch",
-      "status": "rumour",
-      "summary": "Rockstar hasn't announced the online mode, and it isn't part of the 19 November launch. A leaker known as TheGhostOfHope claimed it would follow within about a month, before Christmas. Data miners say multiplayer code is already in the release build. On the other side, Bloomberg's Jason Schreier hasn't expected an announcement soon, and a mix-up over a Bloomberg remark briefly spread a 2027 date that wasn't actually reported.",
+      "title": "GTA 6 Online won't arrive before summer 2027",
+      "status": "reported",
+      "summary": "Rockstar still hasn't announced an online mode. Kotaku reported on 9 December, citing several sources, that it is still in development: the plan was to release it around six months after launch, possibly as a beta first, the way Red Dead Online started. Most of Kotaku's sources thought summer 2027 was likely, and some said it could be later. The earlier leaker claim that online would follow within a month, before Christmas, didn't happen. Data miners say multiplayer code is already in the release build.",
       "settles": "An announcement from Rockstar, or an online mode appearing in the game's menus.",
       "sources": [
+        {
+          "title": "Kotaku: sources say online may not arrive until summer 2027 or later",
+          "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+        },
+        {
+          "title": "Dexerto: what the Kotaku report says",
+          "url": "https://dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/"
+        },
         {
           "title": "GTA BOOM: GTA 6 Online may launch before Christmas, says leaker",
           "url": "https://www.gtaboom.com/gta-6-online-could-launch-right-on-time-for-christmas-f811"
@@ -34,7 +42,8 @@
           "url": "https://gaminghq.eu/2026/11/15/gta-6-online-release-date-rumors-bloomberg-error/"
         }
       ],
-      "added": "2026-11-18"
+      "added": "2026-11-18",
+      "changed": "2027-01-01"
     },
     {
       "id": "day-one-sales",
@@ -64,6 +73,24 @@
       "changed": "2026-11-21"
     },
     {
+      "id": "sales-end-2026",
+      "title": "About 65 million copies sold by the end of December",
+      "status": "estimate",
+      "summary": "Analytics firm Alinea Analytics estimates that GTA 6 sold about 65.4 million copies and made about $5.7 billion between launch and 28 December, including about 2.5 million copies in the week after Christmas. These are outside estimates. Take-Two's only official figures are the launch-day ones: 32.5 million units sold before release and about $3.79 billion by the end of 19 November.",
+      "settles": "Take-Two's next quarterly results, expected in February 2027.",
+      "sources": [
+        {
+          "title": "TweakTown: Alinea estimates 65 million copies",
+          "url": "https://www.tweaktown.com/news/115500/gta-6-is-the-ninth-best-selling-game-of-all-time-with-65-million-copies-sold-analyst-firm-estimates/index.html"
+        },
+        {
+          "title": "VICE: the $5.7 billion estimate is not official",
+          "url": "https://www.vice.com/en/article/gta-6-sales-revenue-december-2026/"
+        }
+      ],
+      "added": "2027-01-01"
+    },
+    {
       "id": "story-dlc",
       "title": "Story DLC with new cities and missions",
       "status": "rumour",
@@ -83,14 +110,18 @@
     },
     {
       "id": "cyberleek-xbox-build",
-      "title": "A hacker says it has leaked a full Xbox build",
+      "title": "A hacker leaked an Xbox build, and fans tried to run it on PC",
       "status": "leak",
-      "summary": "On 19 November, the day the game came out, the account known as Cyberleek posted what it says is a near-complete Xbox build of GTA 6, about 200 GB, labelled as a November 2026 version. The main program file was held back; the account says it will follow on 23 November, or sooner if a crypto token it promotes reaches a set value. PC Gamer, VGC and Kotaku all say they could not verify the files, and Rockstar and Take-Two have not commented on this claim. Since the game is already out, a real build would mostly matter for what it reveals about unreleased content.",
-      "settles": "Reputable outlets confirming the files are genuine, or a statement from Rockstar or Take-Two.",
+      "summary": "On 19 November, the day the game came out, the account known as Cyberleek posted what it says is a near-complete Xbox build of GTA 6, about 200 GB. It released the missing main program file on 23 November. PC Gamer hadn't checked that file itself but said the general view is that the material is genuine. Fan projects then tried to make the build run on PC, and Take-Two has had several of them taken down from GitHub. Its 22 December notice says they use leaked Xbox and PS5 builds and that its investigation is ongoing. Downloading these files is piracy and can carry malware.",
+      "settles": "A statement from Rockstar or Take-Two about the Cyberleek files specifically, or reputable outlets confirming they match the released game.",
       "sources": [
         {
           "title": "PC Gamer: Cyberleek's claimed Xbox build",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/"
+        },
+        {
+          "title": "PC Gamer: Cyberleek releases the missing executable",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/"
         },
         {
           "title": "VGC: Cyberleek claims to release a development build",
@@ -99,9 +130,36 @@
         {
           "title": "Kotaku: the files could not be verified",
           "url": "https://kotaku.com/cyberleek-is-threatening-to-unleash-chaos-again-after-tossing-an-alleged-xbox-build-of-gta-6-onto-the-internet-2000758544"
+        },
+        {
+          "title": "Inven Global: Take-Two's December takedown notice",
+          "url": "https://www.invenglobal.com/articles/30359/vodkas-unofficial-gta-vi-pc-port-disappears-from-github-after-take-two-dmca-notice"
         }
       ],
-      "added": "2026-11-21"
+      "added": "2026-11-21",
+      "changed": "2027-01-01"
+    },
+    {
+      "id": "reduce-vignetting",
+      "title": "A hidden option to reduce the vignette effect",
+      "status": "leak",
+      "summary": "The dark edges around the screen are one of the most common complaints about GTA 6. In late December, a dataminer found a \"Reduce Vignetting\" setting in the game's files that isn't shown in the menu yet, and a well-known Rockstar insider claimed Rockstar can switch it on from its servers. Rockstar hasn't announced it. A Rockstar art director has called the vignette an artistic choice and said the studio fixed a case where it looked stronger than intended.",
+      "settles": "The setting appearing in the game's menu, or Rockstar mentioning it in patch notes.",
+      "sources": [
+        {
+          "title": "Dexerto: hidden vignette setting found after a patch",
+          "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303"
+        },
+        {
+          "title": "Dot Esports: what the datamine shows",
+          "url": "https://dotesports.com/gta/news/gta-6-update-leak-datamine-vignette-filter-settings"
+        },
+        {
+          "title": "GTA BOOM: dataminer finds a Reduce Vignetting option",
+          "url": "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5"
+        }
+      ],
+      "added": "2027-01-01"
     },
     {
       "id": "five-counties",
@@ -196,7 +254,7 @@
       "id": "pc-q1-2027",
       "title": "The PC version comes in early 2027",
       "status": "reported",
-      "summary": "GamesBeat reported that GTA 6 reaches PC in the first quarter of 2027, much sooner than GTA V's 19-month gap. Rockstar hasn't announced a PC version or commented.",
+      "summary": "GamesBeat reported in October that GTA 6 reaches PC in the first quarter of 2027, much sooner than GTA V's 19-month gap. That quarter has now started and Rockstar still hasn't announced a PC version. In December, Take-Two's copyright takedowns against fan-made PC ports described one as made before \"Take-Two's commercial release\", which outlets read as a hint that a PC version is planned. It may just be standard legal wording.",
       "settles": "A Rockstar announcement or a store page.",
       "sources": [
         {
@@ -206,9 +264,14 @@
         {
           "title": "PCWorld: Rockstar did not comment",
           "url": "https://www.pcworld.com/article/3260660/we-guessed-late-2027-for-gta-6-on-pc-a-report-says-q1-2027.html"
+        },
+        {
+          "title": "Gamereactor: Take-Two's takedown notice hints at a PC release",
+          "url": "https://www.gamereactor.eu/take-two-dmca-notice-hints-gta-6-pc-release/"
         }
       ],
-      "added": "2026-11-18"
+      "added": "2026-11-18",
+      "changed": "2027-01-01"
     },
     {
       "id": "delay-2027",
